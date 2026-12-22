@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Mogenet Ventures</title>
+  <rect width="64" height="64" rx="8" fill="#faf9f6"/>
+  <g fill="none" stroke="#20211e" stroke-width="6" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M11 46V23 M11 29Q19 18 27 29V46 M27 29Q35 18 43 29V46"/>
+    <path d="M8 23h3 M8 46h6 M24 46h6 M40 46h6"/>
+  </g>
+  <rect x="51" y="40" width="8" height="8" rx=".6" fill="#20211e"/>
+</svg>
