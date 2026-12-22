@@ -100,3 +100,21 @@ footer p + p { margin-top: 3px; }
 @media (max-width: 560px) {
   .essay > h2 { margin-top: 25px; }
 }
+
+/* Desktop: enlarge typography and reading measure without changing mobile. */
+@media (min-width: 768px) {
+  body { font-size: 18.7px; }
+  .page { max-width: 858px; padding: 59px 31px 48px; }
+  .site-header { gap: 15px 26px; padding-bottom: 15px; margin-bottom: 60px; }
+  .wordmark { font-size: 18.7px; }
+  nav { font-size: 15.4px; gap: 23px; }
+  h1 { font-size: clamp(29.7px, 4.62vw, 41.8px); margin-bottom: 28px; }
+  h2 { font-size: 23.1px; margin-bottom: 19px; }
+  h3 { font-size: 18.7px; }
+  p + p { margin-top: 14px; }
+  section { padding-bottom: 35px; }
+  section + section { padding-top: 33px; }
+  .intro { padding-bottom: 41px; }
+  .intro p:last-child { margin-top: 22px; }
+  .note-date, footer { font-size: 14.3px; }
+}
