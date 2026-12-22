@@ -48,6 +48,7 @@ h1, h2, h3, p { margin: 0; }
 h1 { font-size: clamp(27px, 4.2vw, 38px); line-height: 1.18; letter-spacing: -.042em; font-weight: 700; margin-bottom: 25px; }
 h2 { font-size: 21px; line-height: 1.35; letter-spacing: -.035em; margin-bottom: 17px; }
 h3 { font-size: 17px; line-height: 1.5; margin: 0 0 7px; }
+p, li { letter-spacing: -.03em; }
 p + p { margin-top: 13px; }
 section { padding-bottom: 32px; }
 section + section { padding-top: 30px; border-top: 1px solid var(--line); }
